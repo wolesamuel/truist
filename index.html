@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Learning - Banking Activity Layout</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-300 flex justify-center py-6 font-sans">
+
+<!-- ========== PHONE FRAME ========== -->
+<div class="w-[390px] h-[844px] bg-[#1a1a1a] text-white rounded-[40px] overflow-hidden flex flex-col relative shadow-2xl">
+
+<!-- ===== STATUS BAR (fake) ===== -->
+<div class="flex justify-between items-center px-7 pt-3 text-sm">
+<span>11:16</span>
+<div class="flex items-center gap-1">
+<span>📶</span><span>📶</span><span>95%🔋 </span>
+</div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<div class="px-5 pt-3">
+<div class="flex justify-between items-center">
+<button class="text-2xl">&lt;</button>
+<div class="text-center leading-tight">
+<p class="text-[19px] font-medium">Checking</p>
+<p class="text-[14px] opacity-70">•••• 5799</p>
+</div>
+<button class="text-2xl">⚙️</button>
+</div>
+
+<div class="flex justify-between items-end mt-5">
+<h1 class="text-[32px] font-semibold leading-none">Activity</h1>
+<button class="text-[15px] opacity-80">Statements &gt;</button>
+</div>
+</div>
+
+<!-- ===== TABS ===== -->
+<div class="flex items-center gap-5 px-5 py-4">
+<button class="w-[40px] h-[40px] rounded-full border border-white/70 flex items-center justify-center text-[15px]">All</button>
+<button class="text-[15px] opacity-70">Scheduled</button>
+</div>
+
+<!-- ===== LIST - SCROLLABLE ===== -->
+<div class="flex-1 overflow-y-auto px-2 pb-6">
+
+
+
+<!-- DATE GROUP 2 -->
+<p class="bg-[#333333] rounded-md px-3 py-1 text-[14px] mt-2">Dec 24, 2026</p>
+
+<div class="flex justify-between items-center px-2 py-4 border-b border-white/10">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-sm">$</span>
+<span class="text-[15px]">APPLE.COM</span>
+</div>
+<div class="text-right leading-tight">
+<p class="text-[15px]">-$5.10</p>
+<p class="text-[13px] opacity-70">$3.92</p>
+</div>
+</div>
+
+
+
+<!-- DATE GROUP 4 -->
+<p class="bg-[#333333] rounded-md px-3 py-1 text-[14px] mt-2">Dec 22, 2026</p>
+
+<div class="flex justify-between items-center px-2 py-4 border-b border-white/10">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-sm">$</span>
+<span class="text-[15px]">DOLLARTREE PUEBLO</span>
+</div>
+<div class="text-right leading-tight">
+<p class="text-[15px] opacity-90">-$14.00</p>
+<p class="text-[13px] opacity-70">$9.02</p>
+</div>
+</div>
+
+
+<!-- DATE GROUP 3 -->
+<p class="bg-[#333333] rounded-md px-3 py-1 text-[14px] mt-2">Dec 18, 2026</p>
+
+<div class="flex justify-between items-center px-2 py-4 border-b border-white/10">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-sm">$</span>
+<span class="text-[15px]">TRUIST ACH</span>
+</div>
+<div class="text-right leading-tight">
+<p class="text-[15px] text-green-400">+$23.00</p>
+<p class="text-[13px] opacity-70">$23.02</p>
+</div>
+</div>
+
+
+<!-- DATE GROUP 1 -->
+<p class="bg-[#333333] rounded-md px-3 py-1 text-[14px]">Dec 15, 2026</p>
+
+<!-- ROW TEMPLATE: icon | name | amount / balance -->
+<div class="flex justify-between items-center px-2 py-4 border-b border-white/10">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-sm">$</span>
+<span class="text-[15px]">TRUIST</span>
+</div>
+<div class="text-right leading-tight">
+<p class="text-[15px] opacity-90">-$0.67</p>
+<p class="text-[13px] opacity-70">$0.02</p>
+</div>
+</div>
+
+<div class="flex justify-between items-center px-2 py-4 border-b border-white/10">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-sm">$</span>
+<span class="text-[15px]">TRUIST</span>
+</div>
+<div class="text-right leading-tight">
+<p class="text-[15px] text-green-400">+$0.21</p>
+<p class="text-[13px] opacity-70">$0.69</p>
+</div>
+</div>
+
+<div class="flex justify-between items-center px-2 py-4 border-b border-white/10">
+<div class="flex items-center gap-3">
+<span class="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-sm">$</span>
+<span class="text-[15px]">TRUIST</span>
+</div>
+<div class="text-right leading-tight">
+<p class="text-[15px] text-green-400">+$0.46</p>
+<p class="text-[13px] opacity-70">$0.48</p>
+</div>
+</div>
+
+<p class="bg-[#333333] rounded-md px-3 py-1 text-[14px] mt-2">Dec 1, 2026</p>
+
+</div>
+
+<!-- ===== BOTTOM HOME INDICATOR ===== -->
+<div class="flex justify-center pb-2">
+<div class="w-32 h-1 bg-white rounded-full"></div>
+</div>
+
+</div>
+</body>
+</html>
